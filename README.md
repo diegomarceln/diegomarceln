@@ -17,7 +17,7 @@ Sou o Diego Marcel, de Natal, RN. Conheço o atendimento por dentro: são 18 ano
 
 O código fica em repositórios privados, porque são produtos comerciais. Quer ver por dentro? Peça uma demonstração.
 
-## Aberto a freelas
+## Disponível para projetos freelance
 
 - **SaaS e sistemas internos**, do banco de dados à publicação
 - **Sites, lojas virtuais e landing pages** feitos para gerar contato e venda
