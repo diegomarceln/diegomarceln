@@ -6,10 +6,16 @@ Sou o Diego Marcel, de Natal, RN. Conheço o atendimento por dentro: são 18 ano
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://notas.buzz"><img src="assets/Notas-buzz-GitHub.svg" width="100%" alt="Notas.buzz"></a><br>Notas, tarefas, agenda e arquivos num lugar só, com o assistente de IA Buzz. Em pré-lançamento.</td>
-<td width="33%" valign="top"><a href="https://plubly.com.br"><img src="assets/Plubly-GitHub.svg" width="100%" alt="Plubly"></a><br>Gestão de redes sociais com IA: agendamento, aprovação por link e mensagens num só painel.</td>
-<td width="33%" valign="top"><img src="assets/VectaX-app-GitHub.svg" width="100%" alt="VectaX.app"><br>Gestão da operação: clientes, atendimento, agenda e integrações.</td>
+<td width="50%" valign="top"><a href="https://notas.buzz"><img src="assets/Notas-buzz-GitHub.svg" width="100%" alt="Notas.buzz"></a><br>Notas, tarefas, agenda e arquivos num lugar só, com o assistente de IA Buzz. Em pré-lançamento.</td>
+<td width="50%" valign="top"><a href="https://plubly.com.br"><img src="assets/Plubly-GitHub.svg" width="100%" alt="Plubly"></a><br>Gestão de redes sociais com IA: agendamento, aprovação por link e mensagens num só painel.</td>
 </tr>
+<tr>
+<td width="50%" valign="top"><a href="https://membroslab.com.br"><img src="assets/MembrosLab-GitHub.svg" width="100%" alt="Membros Lab"></a><br>Área de membros com a marca de quem vende cursos: loja, aulas, comunidade e certificados. Em demonstração.</td>
+<td width="50%" valign="top"><img src="assets/VectaX-app-GitHub.svg" width="100%" alt="VectaX.app"><br>Gestão da operação: clientes, atendimento, agenda e integrações no mesmo lugar.</td>
+</tr>
+</table>
+
+<table>
 <tr>
 <td width="33%" valign="top"><a href="https://www.sucesso.cx"><img src="assets/sucesso-cx.svg" width="100%" alt="Sucesso.CX"></a><br>A jornada do cliente em uma plataforma: suporte, onboarding e Customer Success.</td>
 <td width="33%" valign="top"><a href="https://historinhas.kids"><img src="assets/Historinhas-kids-GitHub.svg" width="100%" alt="Historinhas.kids"></a><br>Livros pop-up 3D que contam a história em voz alta e deixam a criança brincar.</td>
