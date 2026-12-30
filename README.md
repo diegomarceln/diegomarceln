@@ -6,12 +6,19 @@ Sou o Diego Marcel, de Natal, RN. Conheço o atendimento por dentro: são 18 ano
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://notas.buzz"><img src="assets/notas-buzz.svg" width="100%" alt="Notas.buzz"></a><br>Notas, tarefas, agenda e arquivos num lugar só. O Buzz, assistente de IA, transforma anotações em próximos passos. Em pré-lançamento.</td>
-<td width="50%" valign="top"><a href="https://www.sucesso.cx"><img src="assets/sucesso-cx.svg" width="100%" alt="Sucesso.CX"></a><br>A jornada do cliente em uma plataforma: Customer Success, suporte, onboarding, tickets e automações.</td>
+<td width="33%" valign="top"><a href="https://notas.buzz"><img src="assets/Notas-buzz-GitHub.png" width="100%" alt="Notas.buzz"></a><br>Notas, tarefas, agenda e arquivos num lugar só, com o assistente de IA Buzz. Em pré-lançamento.</td>
+<td width="33%" valign="top"><a href="https://plubly.com.br"><img src="assets/Plubly-GitHub.png" width="100%" alt="Plubly"></a><br>Gestão de redes sociais com IA: agendamento, aprovação por link e mensagens num só painel.</td>
+<td width="33%" valign="top"><img src="assets/VectaX-app-GitHub.png" width="100%" alt="VectaX.app"><br>Gestão da operação: clientes, atendimento, agenda e integrações.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://www.sejaweb.com.br"><img src="assets/seja-web.svg" width="100%" alt="Seja Web"></a><br>Minha agência digital. Sites, lojas virtuais e campanhas para empresas venderem mais.</td>
-<td width="50%" valign="top"><a href="https://www.sejaweb.dev"><img src="assets/sejaweb-dev.svg" width="100%" alt="Sejaweb.dev"></a><br>Geradores, validadores e conversores para quem desenvolve e testa.</td>
+<td width="33%" valign="top"><a href="https://www.sucesso.cx"><img src="assets/sucesso-cx.svg" width="100%" alt="Sucesso.CX"></a><br>A jornada do cliente em uma plataforma: suporte, onboarding e Customer Success.</td>
+<td width="33%" valign="top"><a href="https://historinhas.kids"><img src="assets/Historinhas-kids-GitHub.png" width="100%" alt="Historinhas.kids"></a><br>Livros pop-up 3D que contam a história em voz alta e deixam a criança brincar.</td>
+<td width="33%" valign="top"><a href="https://www.sejaweb.dev"><img src="assets/sejaweb-dev.svg" width="100%" alt="Sejaweb.dev"></a><br>Geradores, validadores e conversores para quem desenvolve e testa.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://www.sejaweb.com.br"><img src="assets/SejaWeb-GitHub.png" width="100%" alt="Seja Web"></a><br>Minha agência digital: sites, lojas virtuais e campanhas.</td>
+<td width="33%" valign="top"><a href="https://www.agenciastore.com.br"><img src="assets/Agencia-Store-GitHub.png" width="100%" alt="Agência Store"></a><br>Softwares de WhatsApp, SMS, e-mail e automação para usar ou revender.</td>
+<td width="33%" valign="top"><a href="https://www.diegomarcel.com"><img src="assets/Diego-Marcel-GitHub.png" width="100%" alt="Diego Marcel"></a><br>Consultoria e mentoria em operações, suporte e CX.</td>
 </tr>
 </table>
 
