@@ -17,7 +17,7 @@ Sou o Diego Marcel, de Natal, RN. Conheço o atendimento por dentro: são 18 ano
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://www.sucesso.cx"><img src="assets/sucesso-cx.svg" width="100%" alt="Sucesso.CX"></a><br>A jornada do cliente em uma plataforma: suporte, onboarding e Customer Success.</td>
+<td width="33%" valign="top"><a href="https://www.sucesso.cx"><img src="assets/sucesso-cx-3d.svg" width="100%" alt="Sucesso.CX"></a><br>A jornada do cliente em uma plataforma: suporte, onboarding e Customer Success.</td>
 <td width="33%" valign="top"><a href="https://historinhas.kids"><img src="assets/Historinhas-kids-GitHub.svg" width="100%" alt="Historinhas.kids"></a><br>Livros pop-up 3D que contam a história em voz alta e deixam a criança brincar.</td>
 <td width="33%" valign="top"><a href="https://www.sejaweb.dev"><img src="assets/sejaweb-dev.svg" width="100%" alt="Sejaweb.dev"></a><br>Geradores, validadores e conversores para quem desenvolve e testa.</td>
 </tr>
