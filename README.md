@@ -1,4 +1,4 @@
-<a href="https://www.diegomarcel.com"><img src="assets/banner.svg" width="100%" alt="Há 18 anos destravo operações. Hoje faço isso com código. Na animação, senhas de atendimento acumuladas passam por chaves de código e saem resolvidas."></a>
+<a href="https://www.diegomarcel.com"><img src="assets/banner%20(1).svg" width="100%" alt="Diego Marcel. Da operação ao código. 18 anos em operações de atendimento. Desenvolvo sistemas e automações com IA para reduzir filas e retrabalho."></a>
 
 Sou o Diego Marcel, de Natal, RN. Conheço o atendimento por dentro: são 18 anos em operações, suporte e sucesso do cliente. Hoje crio SaaS, sites e automações com IA para empresas brasileiras.
 
@@ -39,7 +39,7 @@ O código fica em repositórios privados, porque são produtos comerciais. Quer 
 
 No dia a dia uso `TypeScript`, `JavaScript`, `PostgreSQL`, `Supabase` e `Cloudflare`.
 
-<a href="mailto:contato@diegomarcel.com"><img src="assets/contato.svg" width="100%" alt="Sua operação travou? Fale comigo."></a>
+<a href="mailto:contato@diegomarcel.com"><img src="assets/contato%20(1).svg" width="100%" alt="Vamos conversar? contato@diegomarcel.com. Enviar e-mail."></a>
 
 [contato@diegomarcel.com](mailto:contato@diegomarcel.com) | [Site](https://www.diegomarcel.com) | [LinkedIn](https://www.linkedin.com/in/diegomarcel) | [Instagram](https://www.instagram.com/diegomarceln) | [X](https://x.com/diegomarceln)
 
